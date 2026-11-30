@@ -1,4 +1,4 @@
-# cis165-lab7
+# cis165-lab6
 # CIS 165 – Lab 6: BMI and Color Mixer
 
 ## Program 1: Body Mass Index
