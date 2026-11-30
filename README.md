@@ -150,8 +150,6 @@ The additional tests check that the order of the colors does not affect the resu
 
 Both programs were compiled separately using C++17 with the `-Wall` and `-Wextra` compiler options during AI-assisted testing. All 17 tests matched the expected results, and no compiler warnings were produced.
 
-Independent verification: [Record your own compilation and testing results and confirm that you ran both final source files.]
-
 ## Code Explanations
 
 ### 1. How does the BMI formula use pounds and inches? Why is height * height needed?
